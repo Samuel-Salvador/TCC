@@ -1,0 +1,21 @@
+# Arquivos de Ambiente e Credenciais Locais
+.env
+.env.local
+
+# Ambientes Virtuais Python
+.venv/
+env/
+venv/
+ENV/
+
+# Caches do Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDEs e Editores
+.idea/
+.vscode/
+*.swp
+*.swo

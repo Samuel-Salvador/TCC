@@ -1,0 +1,17 @@
+# ==============================================================================
+# Dependências do Projeto de TCC (ETL, PostgreSQL e Séries Temporais SARIMAX)
+# ==============================================================================
+
+# --- Engenharia de Dados, Banco de Dados Relacional e ETL ---
+pandas>=2.0.0
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.0
+holidays>=0.50
+
+# --- Modelagem Preditiva de Séries Temporais e Avaliação Estatística (SARIMAX) ---
+statsmodels>=0.14.0
+pmdarima>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
