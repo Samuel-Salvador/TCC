@@ -9,7 +9,7 @@ Este repositório contém a infraestrutura completa de **Engenharia de Dados (ET
 
 O modelo integra de forma auditável **duas variáveis exógenas ($X_t$)**:
 1. **Precipitação Pluviométrica Diária ($X_{\text{chuva}}$)**: Medições horárias do **INMET (Instituto Nacional de Meteorologia)** cruzadas espacial e temporalmente com o local e horário exatos de cada sinistro.
-2. **Feriados Nacionais e Feriados Prolongados ($X_{\text{feriado}}$ e $X_{\text{feriado\_prolongado}}$)**: Captura de fluxos atípicos e picos de deslocamento intermunicipal/interestadual.
+2. **Feriados Nacionais e Feriados Prolongados ($X_{\text{feriado}}$ e $X_{\text{prolongado}}$)**: Captura de fluxos atípicos e picos de deslocamento intermunicipal/interestadual.
 
 ---
 
@@ -279,7 +279,7 @@ O modelo preditivo ajustado para cada trecho possui a formulação algébrica:
 
 $$\Phi_p(B) \tilde{\Phi}_P(B^s) (1 - B)^d (1 - B^s)^D \left( Y_t - \sum_{k=1}^{m} \beta_k X_{k,t} \right) = c + \Theta_q(B) \tilde{\Theta}_Q(B^s) \varepsilon_t$$
 
-onde $s = 7$ (sazonalidade semanal) e as variáveis exógenas são $X_t = [X_{\text{chuva}}, X_{\text{feriado}}, X_{\text{feriado\_prolongado}}]^T$.
+onde $s = 7$ (sazonalidade semanal) e as variáveis exógenas são $X_t = [X_{\text{chuva}}, X_{\text{feriado}}, X_{\text{prolongado}}]^T$.
 
 ### 10.1. Estratégia de Ajuste de Hiperparâmetros (Stepwise)
 * Algoritmo canônico de Hyndman e Khandakar (2008) via `pmdarima.auto_arima`.

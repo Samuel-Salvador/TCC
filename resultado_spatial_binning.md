@@ -14,7 +14,7 @@ O presente experimento avaliou o **dilema da resolução espacial** (*spatial bi
 2. **Impacto da Alta Resolução (5 km)**: A escala hiperlocal de **5 km** sofre com **acentuada taxa de esparsidade** (89,9% de contagens nulas), o que desafia as premissas gaussianas do SARIMAX, embora ofereça máxima precisão geográfica para viaturas.
 3. **Escala Macro (50 km)**: A escala de **50 km** praticamente elimina a esparsidade e eleva o volume diário, porém perde a capacidade de identificar pontos críticos locais (*hotspots*) de sinistralidade.
 4. **Significância Exógena da Chuva ($X_{\text{chuva}}$)**: A variável exógena de precipitação pluviométrica horária demonstrou forte significância estatística ($p\text{-valor} < 0{,}05$) em **75,5% dos trechos de 20 km**, especialmente em rodovias de serra e litorâneas (como BR-101 e BR-277).
-5. **Significância Exógena de Feriados ($X_{\text{feriado}}$ e $X_{\text{feriado\_prolongado}}$)**: A variável de calendário apresentou forte significância estatística com $\beta > 0$ em corredores turísticos litorâneos (ex.: BR-101/SC com $p < 0{,}001$), capturando os picos de tráfego de feriados. Em corredores estritamente industriais/cargueiros, o impacto do feriado dissipa-se devido à redução do tráfego comercial e restrições de caminhões pela PRF.
+5. **Significância Exógena de Feriados ($X_{\text{feriado}}$ e $X_{\text{prolongado}}$)**: A variável de calendário apresentou forte significância estatística com $\beta > 0$ em corredores turísticos litorâneos (ex.: BR-101/SC com $p < 0{,}001$), capturando os picos de tráfego de feriados. Em corredores estritamente industriais/cargueiros, o impacto do feriado dissipa-se devido à redução do tráfego comercial e restrições de caminhões pela PRF.
 
 ---
 
@@ -95,7 +95,7 @@ Amostra detalhada dos trechos com maior volume de acidentes e seus respectivos d
 ### 5.2. Validação da Abordagem 'Caixa Branca' para Precipitação ($X_{\text{chuva}}$)
 - O SARIMAX permite extrair diretamente o coeficiente $\beta_{\text{chuva}}$, comprovando estatisticamente o acréscimo médio esperado de acidentes a cada milímetro de precipitação contemporânea, com destaque para a Serra do Mar (BR-277/PR) e Rodovia da Morte (BR-381/MG).
 
-### 5.3. Efeito das Variáveis de Feriado ($X_{\text{feriado}}$ e $X_{\text{feriado\_prolongado}}$)
+### 5.3. Efeito das Variáveis de Feriado ($X_{\text{feriado}}$ e $X_{\text{prolongado}}$)
 - **Absorção pela Sazonalidade Semanal ($s=7$)**: Como o SARIMAX opera com periodicidade $s=7$, os termos autorregressivos semanais já capturam grande parte dos picos recorrentes de fins de semana em que a maioria dos feriados prolongados incide.
 - **Heterogeneidade Causal por Perfil de Rodovia**:
   - Em **rodovias turísticas/litorâneas** (ex.: BR-101/SC e BR-116/RJ), o $\beta_{\text{feriado}}$ apresentou coeficientes positivos e altamente significativos ($p < 0{,}05$), comprovando o impacto direto do afluxo maciço de veículos leves em datas comemorativas.
